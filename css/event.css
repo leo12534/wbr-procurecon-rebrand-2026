@@ -1,0 +1,29 @@
+/*
+Site Name: ProcureCon Rebrand
+Event: ProcureCon East theme (default theme of the brand master site)
+Year: 2026
+URL: https://pconrebrand.wbresearch.com/
+----------------------------------------------------------------*/
+:root {
+    --pallette: #0505B0 #0021FC #08C9F7 #03E8AB;
+
+    --event-color-primary: #0505B0;
+    --event-color-secondary: #0021FC;
+    --event-color-tertiary: #08C9F7;
+    --event-color-accent: #03E8AB;
+    --event-color-footer: var(--event-color-secondary);
+    --event-header-color: #070749;
+
+    --event-logo-knockout: url('../img/logo-knockout.svg');
+
+    --event-hero: var(--event-color-primary) url('../img/content/hero-mobile.jpg') center / cover no-repeat;
+    --event-hero-gradient: radial-gradient(58.28% 184.2% at 28.75% 35.83%, rgba(0, 33, 252, 0) 0%, hsl(from var(--event-color-primary) h s l / 60%) 100%);
+    --event-hero-info-circle: var(--event-color-primary);
+    --event-hero-info-gradient: linear-gradient(104.55deg, hsl(from var(--event-color-secondary) h s l / 70%) 58.25%, hsl(from var(--event-color-primary) h s l / 60%) 100%);
+
+    --event-speaker-border: url('../img/speaker-border.png');
+    --event-image-gradient: linear-gradient(240deg, hsl(from var(--event-color-primary) h s l / 0%) 48.41%, hsl(from var(--event-color-primary) h s l / 60%) 100%);
+
+    --nav-last-btn-bg: var(--event-color-accent);
+    --nav-last-btn-text: var(--event-color-primary);
+}
