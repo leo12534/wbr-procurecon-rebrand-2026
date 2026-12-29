@@ -1,0 +1,256 @@
+/*
+Site Name: ProcureCon Master Rebrand Style Sheet
+Year: 2026
+URL: All ProcureCon Branded Events
+Ported from the ECO Admin brand sheet (brands/procurecon/procurecon.css) to the
+Bootstrap 5 ECO2 template selectors (#eco-header, #eco-primary-nav,
+#eco-content, #eco-footer).
+----------------------------------------------------------------*/
+:root {--event-font-primary: 'Hanken Grotesk', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-font-secondary: 'Red Hat Display', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-font-tertiary: 'Archivo Narrow', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-br-global: calc(1.3125em - 1px);}
+
+/********************************
+Global
+********************************/
+body {background-color: #f2f2f2;}
+
+/********************************
+Header / Hero
+********************************/
+body.front-page #eco-header {position: relative; overflow: hidden; height: 100vh; border-bottom-left-radius: var(--event-br-global); border-bottom-right-radius: var(--event-br-global); box-shadow: none;}
+#eco-header::before {content: ""; position: absolute; inset: 0; z-index: 1; background: var(--event-hero-gradient), rgba(0, 0, 0, .4); pointer-events: none;}
+#eco-header .video-container {display: none; position: absolute; inset: 0; overflow: hidden;}
+#eco-header .video-container video {width: 100%; height: 100%; object-fit: cover;}
+#eco-hero-info {border-radius: var(--event-br-global); background: var(--event-hero-info-gradient);}
+#eco-hero-info::before {content: ""; position: absolute; top: -80%; left: -5%; width: 36em; height: 35em; border-radius: 50%; background-color: var(--event-hero-info-circle);}
+#eco-hero-info > * {position: relative; color: #fff !important;}
+#eco-hero-info :is(h1, h2) {font-size: 3rem;}
+#eco-hero-info h1 {letter-spacing: -2px; text-wrap: balance;}
+#eco-hero-info p {font-family: var(--event-font-secondary);}
+@media (min-width: 576px) {#eco-header .video-container {display: block;}}
+@media (min-width: 768px) {#eco-hero-info {width: 80vw; margin-left: auto; margin-right: 5vw;}}
+@media (min-width: 992px) {#eco-hero-info h1 {font-size: 4rem;}}
+@media (min-width: 1200px) {#eco-hero-info {width: 48vw;}}
+
+/********************************
+Primary Nav
+********************************/
+#eco-primary-nav.navbar-dark {--bs-navbar-color: #fff; --bs-navbar-hover-color: #fff;}
+#eco-primary-nav.bg-light {background-color: #fff !important; border-bottom-left-radius: var(--event-br-global); border-bottom-right-radius: var(--event-br-global);}
+#eco-primary-nav.bg-light .navbar-brand {flex-basis: 44px;}
+#eco-primary-nav .navbar-nav .nav-link {font-family: var(--event-font-tertiary); border-radius: var(--event-br-global);}
+#eco-primary-nav .eco-nav-item > .nav-link:hover {color: #fff; background-color: var(--event-color-secondary);}
+#eco-primary-nav .dropdown-menu {border-radius: var(--event-br-global); overflow: hidden;}
+#eco-primary-nav .dropdown-item {font-family: var(--event-font-tertiary);}
+#eco-primary-nav .dropdown-item:hover, #eco-primary-nav .dropdown-item:focus {color: #fff; background-color: var(--event-color-secondary);}
+#eco-primary-nav .eco-cross-event-toggle {color: var(--event-color-accent); cursor: pointer;}
+#eco-primary-nav .btn-nav-last {color: var(--nav-last-btn-text, #fff); background: var(--nav-last-btn-bg, var(--event-color-secondary));}
+#eco-primary-nav .btn-nav-last:hover {color: var(--nav-last-btn-text-hover, #fff); background: var(--nav-last-btn-bg-hover, var(--event-color-primary));}
+
+/********************************
+Cross-Event Modal
+********************************/
+#cross-event-nav .modal-dialog {max-width: unset; background: linear-gradient(180deg, #00000075 0%, var(--event-color-primary) 100%);}
+#cross-event-nav .modal-content {min-height: 100vh; max-width: 1200px; margin-inline: auto; border-radius: 0;}
+#cross-event-nav .list-group-item, #cross-event-nav .list-group-item .nav-link {border-color: #ffffff80 !important; color: #ffffffb3;}
+#cross-event-nav .list-group-item:hover, #cross-event-nav .list-group-item:hover .nav-link {border-color: #fff !important; color: #fff !important;}
+#cross-event-nav .list-group-item .nav-link {padding-block: .25rem; font-size: 1.5em; line-height: 1.2;}
+#cross-event-nav .list-group-item .nav-link sup {display: none; font-size: .5em;}
+#cross-event-nav .list-group-item:hover .nav-link sup {display: inline-block;}
+@media (min-width: 992px) {#cross-event-nav .list-group-item .nav-link {font-size: 2.5em;}}
+body.front-page.modal-open #eco-primary-nav {z-index: 9999; background: unset !important; border: none !important; box-shadow: unset !important; --bs-navbar-color: #fff; --bs-navbar-hover-color: #fff;}
+body.front-page.modal-open #eco-primary-nav .navbar-brand {flex-basis: clamp(120px, 30vw, 200px);}
+body.front-page.modal-open #eco-primary-nav .navbar-brand .eco-logo-knockout {display: block;}
+body.front-page.modal-open #eco-primary-nav .navbar-brand .eco-logo-color {display: none;}
+
+/********************************
+Footer
+********************************/
+#eco-footer .slick-slide {background-color: #fff; border-radius: var(--event-br-global) !important;}
+#eco-footer .slick-slide img {aspect-ratio: 4 / 3; object-fit: contain;}
+#eco-footer-credits {margin: .5em; width: auto; border-radius: 1em; background-color: var(--event-color-footer, var(--event-color-primary));}
+#eco-footer-credits .row {padding-bottom: 6em !important; background: var(--event-logo-knockout) 10% 92% / 250px no-repeat;}
+#eco-footer-credits a:hover {color: var(--event-color-accent) !important;}
+@media (min-width: 768px) {#eco-footer-credits .row {padding-bottom: 1.5rem !important; background-position: 100% 85%;}}
+
+/********************************
+Typography
+********************************/
+body :is(h1, h2, h3, h4, h5, h6) {font-weight: 400; color: var(--event-header-color); font-family: var(--event-font-primary); letter-spacing: -.05rem;}
+body #eco-content :is(p, div, ul, ol, li, table, address, blockquote, cite, label, input) {font-family: var(--event-font-secondary);}
+body #eco-content a:not(.btn) {font-weight: 700; font-family: var(--event-font-tertiary);}
+body #eco-content a:not(.btn):hover, body #eco-content a:not(.btn):focus {color: var(--event-color-primary);}
+
+/********************************
+Utility Classes
+********************************/
+.font-primary {font-family: var(--event-font-primary) !important;}
+.font-secondary {font-family: var(--event-font-secondary) !important;}
+.font-tertiary {font-family: var(--event-font-tertiary) !important;}
+.bg-color-primary {background-color: var(--event-color-primary) !important;}
+.bg-color-tertiary {background-color: var(--event-color-tertiary) !important;}
+.bg-color-accent {background-color: var(--event-color-accent) !important;}
+.text-color-primary {color: var(--event-color-primary) !important;}
+.text-color-secondary {color: var(--event-color-secondary) !important;}
+.text-color-tertiary {color: var(--event-color-tertiary) !important;}
+.text-color-accent {color: var(--event-color-accent) !important;}
+.text-color-header {color: var(--event-header-color) !important;}
+.border-event {border-color: var(--event-header-color) !important;}
+.text-balance {text-wrap: balance;}
+@media (min-width: 768px) {.mt-md-n2 {margin-top: -.5rem !important;}}
+
+/********************************
+Buttons + Icons
+********************************/
+.btn {font-family: var(--event-font-tertiary); font-weight: 600; text-shadow: none; border-radius: var(--event-br-global); padding: .5em 1.5em;}
+.btn-inverse, .btn-event {border: 0;}
+.btn-circle {padding: 0; border: 0; border-radius: 50%; line-height: 0;}
+.btn-circle svg {width: 40px; height: 40px;}
+.btn-circle rect {fill: var(--event-color-secondary); transition: fill .2s ease;}
+.btn-circle:hover rect {fill: var(--event-color-primary);}
+.btn-circle path, .icon-arrow path {fill: none; stroke: currentColor;}
+.btn-circle path {stroke: #f9f9f9;}
+.btn-circle:focus-visible {outline: 2px solid var(--event-color-accent); outline-offset: 2px;}
+.icon-arrow {width: 20px;}
+.icon-pin {width: 15px; fill: none; stroke: currentColor; stroke-width: .9;}
+.nav-pills .nav-link.btn-outline-event {border: 1px solid var(--event-header-color) !important;}
+.nav-pills .nav-link.btn-outline-event:is(:hover, .active) {color: #fff !important; background: var(--event-color-primary);}
+
+/********************************
+Event Gradients
+********************************/
+.gradient-img {background: var(--event-image-gradient);}
+.gradient-img :is(img, video) {position: relative; z-index: -1; display: block;}
+
+/********************************
+Key Numbers
+********************************/
+.stats-band {background: radial-gradient(circle at -6em -16em, transparent 25em, var(--event-color-secondary) calc(25em + 1px) 29em, transparent calc(29em + 1px)), linear-gradient(-1deg, var(--event-color-accent) .75em, transparent calc(.75em + 1px)), var(--event-color-primary);}
+
+/********************************
+You Need Scroller
+********************************/
+.you-need {padding-left: 4%; border-radius: var(--event-br-global);}
+.you-need-deco {max-width: 45%;}
+.you-need-circle {right: -25%; width: 75%; aspect-ratio: 1; background-color: var(--event-color-secondary);}
+.you-need-heading {padding-right: 4%;}
+.you-need-heading h2 {font-size: clamp(2.2rem, 4vw, 5rem);}
+.you-need-scroller {padding-left: 8%;}
+.you-need-ticker {height: 360px;}
+.you-need-ticker::before, .you-need-ticker::after {content: ""; position: absolute; left: 0; z-index: 1; width: 100%; height: 60px;}
+.you-need-ticker::before {top: 0; background: linear-gradient(to bottom, var(--event-color-secondary), transparent);}
+.you-need-ticker::after {bottom: 0; background: linear-gradient(to top, var(--event-color-secondary), transparent);}
+.you-need-ticker ul {animation: youNeedScroll 18s linear infinite;}
+.you-need-ticker li {height: 120px; font-size: clamp(1.8rem, 3.2vw, 4rem);}
+@keyframes youNeedScroll {0%, 18% {transform: translateY(0);} 100% {transform: translateY(-70%);}}
+@media (prefers-reduced-motion: reduce) {.you-need-ticker ul {animation: none;}}
+
+/********************************
+Speakers
+********************************/
+.speaker-borders img {transition: border-radius .1s ease-out;}
+.speaker-borders::before {content: ""; position: absolute; inset: 0; z-index: 1; background: var(--event-speaker-border) center / contain no-repeat; rotate: 180deg; opacity: 0; transition: opacity .1s ease-out;}
+.speaker-borders:hover::before {opacity: 1;}
+.speaker-borders:hover img {border-radius: 50% !important;}
+
+/********************************
+Why You Need ProcureCon
+********************************/
+@media (min-width: 992px) {
+    .hover-card {height: max(45vh, 34.37em);}
+    .hover-card .card {transition: margin-top .2s ease-in-out;}
+    .hover-card .card-text {display: grid; grid-template-rows: 0fr; margin: 0 !important; opacity: 0; transition: grid-template-rows .2s ease-in-out, opacity .2s ease-in-out;}
+    .hover-card .card-text > span {overflow: hidden;}
+    .hover-card:is(:hover, :focus-within) .card {margin-top: -10em;}
+    .hover-card:is(:hover, :focus-within) .card-text {grid-template-rows: 1fr; opacity: 1; font-size: 18px;}
+}
+@media (min-width: 1600px) {.hover-card {height: max(45vh, 40.6em);}}
+
+/********************************
+Who Attended
+********************************/
+.who-attended-icon {width: 5.5em; height: 5.5em; border: .35em solid var(--event-color-tertiary);}
+.who-attended-icon::before {content: ""; position: absolute; inset: 0; background: var(--event-color-primary); mask: var(--industry-icon) center / contain no-repeat;}
+.industry-banking {--industry-icon: url('../img/industries/banking-financial-services.png');}
+.industry-manufacturing {--industry-icon: url('../img/industries/manufacturing-industrial.png');}
+.industry-technology {--industry-icon: url('../img/industries/technology-software.png');}
+.industry-consumer {--industry-icon: url('../img/industries/consumer-goods-retail.png');}
+.industry-logistics {--industry-icon: url('../img/industries/logistics-supply-chain.png');}
+.industry-travel {--industry-icon: url('../img/industries/travel-hospitality.png');}
+.industry-healthcare {--industry-icon: url('../img/industries/healthcare-life-sciences.png');}
+.industry-telecommunications {--industry-icon: url('../img/industries/telecommunications.png');}
+.industry-energy {--industry-icon: url('../img/industries/energy-utilities.png');}
+.industry-public-sector {--industry-icon: url('../img/industries/public-sector.png');}
+
+/********************************
+This Year's Focus + Testimonials
+********************************/
+.focus-img {min-height: 300px; max-height: 550px;}
+#carousel-focus .carousel-item {min-height: 26em;}
+.quote-mark {width: 49px; fill: var(--event-color-secondary);}
+#carousel-testimonials .carousel-item > .row {min-height: inherit;}
+#carousel-testimonials .testimonial-card {min-height: 500px;}
+
+/********************************
+Attendee Logos
+********************************/
+@media (min-width: 1200px) {.attendee-logo {width: 116px !important;}}
+
+/********************************
+Agenda at a Glance
+********************************/
+.btn-accordion {rotate: 0deg; transition: rotate .3s ease-in-out;}
+.btn-accordion.collapsed {rotate: 45deg;}
+
+/********************************
+Register Banner
+********************************/
+.register-banner-deco {left: -3em; max-width: 70%;}
+.register-banner sup {top: -1em; font-size: .4em;}
+
+/********************************
+Community In Numbers
+********************************/
+.community-grid {gap: .3em; grid-template-columns: 1.5fr 1fr; grid-template-areas: "countries register" "video video" "speakers image" "participants participants" "heading heading";}
+.community-countries {grid-area: countries;}
+.community-register {grid-area: register;}
+.community-video {grid-area: video;}
+.community-image {grid-area: image;}
+.community-participants {grid-area: participants;}
+.community-speakers {grid-area: speakers;}
+.community-heading {grid-area: heading;}
+@media (min-width: 992px) {
+    .community-grid {grid-template-columns: repeat(12, 1fr); grid-template-areas:
+        "countries countries video video video video video register register register register register"
+        ". . video video video video video image image . . ."
+        ". . video video video video video participants participants participants participants ."
+        ". . . . speakers speakers speakers participants participants participants participants ."
+        "heading heading heading heading speakers speakers speakers . . . . .";}
+}
+
+/********************************
+Share The Knowledge
+********************************/
+@media (min-width: 992px) {
+    .resource-card .btn-circle {opacity: 0; transition: opacity .3s ease-in-out;}
+    .resource-card:is(:hover, :focus-within) .btn-circle {opacity: 1;}
+}
+
+/********************************
+Coming Soon + Check Out More Events
+********************************/
+.event-tile {min-height: 200px; background-color: var(--tile-bg); transition: filter .2s ease;}
+.event-tile:hover {filter: brightness(1.12);}
+.event-tile-info {flex: 1 0 60%;}
+.event-tile-circles {flex: 0 1 40%; min-width: 0; overflow: visible; scale: .6; transform-origin: right bottom;}
+@media (min-width: 1200px) {.event-tile-circles {scale: 1;}}
+.event-tile-circles path:nth-child(1) {fill: var(--tile-circle-1);}
+.event-tile-circles path:nth-child(2) {fill: var(--tile-circle-2);}
+.event-tile-circles path:nth-child(3) {fill: var(--tile-overlap);}
+.event-tile-it-sourcing {--tile-bg: #007a59; --tile-circle-1: #03bd7d; --tile-circle-2: #82ff00; --tile-overlap: #03e8c7;}
+.event-tile-east {--tile-bg: #0505b0; --tile-circle-1: #0021fc; --tile-circle-2: #08c9f7; --tile-overlap: #03e8ab;}
+.event-tile-contingent-staffing-connect {--tile-bg: #7d1f0a; --tile-circle-1: #cc4705; --tile-circle-2: #f2b578; --tile-overlap: #a1335e;}
+.event-tile-marketing {--tile-bg: #4705c7; --tile-circle-1: #9105de; --tile-circle-2: #ff73de; --tile-overlap: #e508bd;}
+.event-tile-eu-connect {--tile-bg: #252358; --tile-circle-1: #2e2c6e; --tile-circle-2: #f26583; --tile-overlap: #343278;}
+.event-tile-mkt-eu-connect {--tile-bg: #015ca5; --tile-circle-1: #00f8f7; --tile-circle-2: #03396e; --tile-overlap: #005fb0;}
+.event-tile-mkt-eu {--tile-bg: #04437c; --tile-circle-1: #2fb9ff; --tile-circle-2: #0775ad; --tile-overlap: #04437c;}
+.event-tile-tt {--tile-bg: #560046; --tile-circle-1: #8e0281; --tile-circle-2: #fc8770; --tile-overlap: #ee2964;}
