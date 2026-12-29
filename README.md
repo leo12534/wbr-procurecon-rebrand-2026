@@ -48,7 +48,7 @@ The master site is a demo, so parts of it are placeholder content. For this copy
 
 ## Fonts and assets
 
-- The live site loads its fonts from a Typekit kit, so this copy uses close matches from Google Fonts: Hanken Grotesk (for Komet), Red Hat Display (for Niveau Grotesk) and Archivo Narrow (for Proxima Nova Condensed)
+- Komet, Niveau Grotesk and Proxima Nova Condensed load from the same Adobe Typekit kit as the live site. Close matches from Google Fonts are the fallbacks: Hanken Grotesk, Red Hat Display and Archivo Narrow.
 - Photography, logos and the community video are stored in the repo. The hero video streams from the live site, with a poster image in the repo as a fallback.
 - Bootstrap 5.3.8, jQuery 3.7.1, Slick 1.8.1 and Font Awesome Free 7.3.1 load from cdnjs, pinned to exact versions with SRI hashes. Country flags load from flag-icons 7.2.3 on jsDelivr.
 

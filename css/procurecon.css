@@ -6,7 +6,7 @@ Ported from the ECO Admin brand sheet (brands/procurecon/procurecon.css) to the
 Bootstrap 5 ECO2 template selectors (#eco-header, #eco-primary-nav,
 #eco-content, #eco-footer).
 ----------------------------------------------------------------*/
-:root {--event-font-primary: 'Hanken Grotesk', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-font-secondary: 'Red Hat Display', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-font-tertiary: 'Archivo Narrow', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-br-global: calc(1.3125em - 1px);}
+:root {--event-font-primary: komet, 'Hanken Grotesk', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-font-secondary: niveau-grotesk, 'Red Hat Display', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-font-tertiary: proxima-nova-condensed, 'Archivo Narrow', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; --event-br-global: calc(1.3125em - 1px);}
 
 /********************************
 Global
